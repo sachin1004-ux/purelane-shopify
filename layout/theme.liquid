@@ -1,5 +1,8 @@
 <!doctype html>
 <html class="js" lang="{{ request.locale.iso_code }}">
+
+  {{ 'purelane-home.css' | asset_url | stylesheet_tag }}
+  
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -320,6 +323,8 @@
       }
     </script>
   </head>
+
+  {{ 'purelane-home.js' | asset_url | script_tag }}
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">

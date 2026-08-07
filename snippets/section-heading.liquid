@@ -1,0 +1,17 @@
+{% comment %}
+Reusable section heading
+
+Parameters:
+- title
+- subtitle
+{% endcomment %}
+
+<div class="purelane-section-heading">
+  {% if title != blank %}
+    <h2>{{ title }}</h2>
+  {% endif %}
+
+  {% if subtitle != blank %}
+    <p>{{ subtitle }}</p>
+  {% endif %}
+</div>

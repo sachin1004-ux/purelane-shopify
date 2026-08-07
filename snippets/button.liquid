@@ -1,0 +1,13 @@
+{% comment %}
+Reusable Button
+
+Parameters:
+- text
+- url
+{% endcomment %}
+
+{% if text != blank %}
+<a href="{{ url | default: '#' }}" class="purelane-button">
+  {{ text }}
+</a>
+{% endif %}
